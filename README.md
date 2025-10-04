@@ -2,8 +2,6 @@
 > 
 👋 Hi, I'm Mohamed — A Robotics and software developer passionate about Robotics, autonomous systems. I work with C++, Python, and Flutter to build real world intelligent robots and user-friendly applications.
 
-#### Always learning, Always building.
-
 
 <p align="center">
   <a href="https://skillicons.dev">
