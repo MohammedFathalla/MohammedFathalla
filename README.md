@@ -14,5 +14,3 @@
 
 ---
 
-### GitHub Stats:
-<img align="center" alt="Mohammed's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MohammedFathalla&show_icons=true&hide_border=true&title_color=1E90FF&icon_color=00BFFF&bg_color=000000&text_color=E0F0FF&border_color=1E90FF" />
